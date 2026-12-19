@@ -1,0 +1,13 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Packaged app bundle
+build/
+
+# Xcode & macOS
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+.DS_Store
