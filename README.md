@@ -1,5 +1,7 @@
 # CyncMenu
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A lightweight, native macOS menu bar app built with Swift and SwiftUI to control **GE Cync** lightbulbs directly over the Cync Cloud API — no extra hub, Docker container, or router DNS tweaks required.
 
 ## Features
@@ -80,3 +82,7 @@ swift run CyncSelfTest
 ## Disclaimer
 
 This project is an independent, unofficial client that uses the reverse-engineered GE Cync cloud protocol and is not affiliated with or endorsed by GE Lighting or Savant Systems.
+
+## License
+
+This project is licensed under the **MIT + NO CLAUDE License (`MITNC-1.0` / `LicenseRef-MITNC-1.0`)**. See [LICENSE](LICENSE) for full terms.
